@@ -17,7 +17,7 @@ I'm a Computer Science Engineering student at **SRM Institute of Science and Tec
 
 ### 🛠️ Technologies & Tools
 
-- **Languages:** Java, C++, JavaScript
+- **Languages:** Java, C++, JavaScript,Python
 - **Frontend:** HTML, CSS, JavaScript
 - **Backend:** Java, Spring Boot
 - **Database:** MySQL
