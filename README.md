@@ -92,4 +92,4 @@ A full-stack e-commerce web application providing a seamless online shopping exp
 
 ### ⭐ Always learning, building, and innovating.
 
-*Turning ideas into intelligent and impactful software solutions.*
+*Turning ideas into intelligent and impactful software solutions.
